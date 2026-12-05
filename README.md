@@ -21,44 +21,28 @@ Expected Graduation: March 2027
 ## 💻 Technical Skills
 
 **Programming Languages**
-- Python
-- R
-- SQL
+- Python, R, SQL
 
 **Web Technologies**
-- HTML
-- CSS
-- JavaScript
+- HTML, CSS, JavaScript
 
 **Python Libraries & Modules**
-- Pandas
-- NumPy
-- psutil
+- Pandas, NumPY, psutil
 
 **File Handling & Logging**
-- JSON
-- Logging
-- File Handling
-- Exception Handling
+- JSON, Logging, File Handling, Exception Handling
 
 **Data Technologies**
 - Apache Spark (Basics)
 
 **Data Visualization**
-- Tableau (Basics)
-- Power BI (Basics)
+- Tableau (Basics), Power BI (Basics)
 
 **Developer Tools**
-- Git
-- GitHub
-- VS Code
-
+- Git, GitHub, VS Code
+  
 **Other Skills**
-- Data Analytics
-- Machine Learning
-- Prompt Engineering
-- Problem-Solving
-- Teamwork and Communication
+- Problem-Solving, Teamwork and Communication
 
 ---
 
